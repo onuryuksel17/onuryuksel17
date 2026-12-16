@@ -12,6 +12,12 @@ Borsa İstanbul ve Türkiye finans verisi üzerine açık kaynak araçlar geliş
 | [qmj-bist](https://github.com/onuryuksel17/qmj-bist) | *Quality Minus Junk* faktörünün Borsa İstanbul replikasyonu | — |
 | [bist-temettu-testi](https://github.com/onuryuksel17/bist-temettu-testi) | Krizde temettü testi: 2014 ve 2018'de kurulan temettü portföyleri ana paranın ne kadarını geri getirdi? | — |
 
+#### Son katkılar
+
+- [evdspy #39](https://github.com/SermetPekin/evdspy-repo/pull/39) — Testlerin yanlış koşulda atlanmasını düzelttim ve eski EVDS3 seri kodlarını güncelledim. (açık)
+- [evdspy #40](https://github.com/SermetPekin/evdspy-repo/pull/40) — Türkçe büyük İ içeren aramalarda sonuç bulunamaması sorununu düzelttim. (açık)
+- [pandas #73112](https://github.com/pandas-dev/pandas/pull/73112) — Düzensiz zaman serisinin ardından ikincil eksende düzenli seri çizimi için regresyon testi ekledim. (açık, taslak)
+
 #### 🤝 Katkı yapmak ister misiniz?
 
 **Ana proje: [bistpanel](https://github.com/onuryuksel17/bistpanel).** Türkçe ya da İngilizce, küçük ve iyi tarif edilmiş işlerle başlayabilirsiniz; ilk PR'ınıza iki gün içinde dönüyoruz.
