@@ -1,0 +1,19 @@
+### Merhaba 👋
+
+Borsa İstanbul ve Türkiye finans verisi üzerine açık kaynak araçlar geliştiriyorum. Tüm projeler katkıya açık; issue ve PR'lar Türkçe ya da İngilizce olabilir.
+
+*I build open-source tools for Borsa Istanbul and Turkish financial data. Contributions in Turkish or English are welcome.*
+
+| Proje | Ne yapar | Kurulum |
+|---|---|---|
+| [bistpanel](https://github.com/onuryuksel17/bistpanel) [![PyPI](https://img.shields.io/pypi/v/bistpanel.svg)](https://pypi.org/project/bistpanel/) | Borsa İstanbul bültenleri ve KAP mali tablolarından, kottan çıkan şirketleri de içeren şirket paneli | `pip install bistpanel` |
+| [tms29](https://github.com/onuryuksel17/tms29) [![PyPI](https://img.shields.io/pypi/v/tms29.svg)](https://pypi.org/project/tms29/) | TL serilerini TÜFE ile TMS 29 (enflasyon muhasebesi) mantığına göre düzeltir | `pip install tms29` |
+| [awesome-bist](https://github.com/onuryuksel17/awesome-bist) | BIST ve Türkiye finans verisi için kaynak listesi | — |
+| [qmj-bist](https://github.com/onuryuksel17/qmj-bist) | *Quality Minus Junk* faktörünün Borsa İstanbul replikasyonu | — |
+
+#### 🤝 Katkı yapmak ister misiniz?
+
+Küçük ve iyi tarif edilmiş başlangıç işleri:
+[bistpanel](https://github.com/onuryuksel17/bistpanel/labels/good%20first%20issue) ·
+[tms29](https://github.com/onuryuksel17/tms29/labels/good%20first%20issue) ·
+[awesome-bist](https://github.com/onuryuksel17/awesome-bist/issues)
