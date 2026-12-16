@@ -10,6 +10,7 @@ Borsa İstanbul ve Türkiye finans verisi üzerine açık kaynak araçlar geliş
 | [tms29](https://github.com/onuryuksel17/tms29) [![PyPI](https://img.shields.io/pypi/v/tms29.svg)](https://pypi.org/project/tms29/) | TL serilerini TÜFE ile TMS 29 (enflasyon muhasebesi) mantığına göre düzeltir | `pip install tms29` |
 | [awesome-bist](https://github.com/onuryuksel17/awesome-bist) | BIST ve Türkiye finans verisi için kaynak listesi | — |
 | [qmj-bist](https://github.com/onuryuksel17/qmj-bist) | *Quality Minus Junk* faktörünün Borsa İstanbul replikasyonu | — |
+| [bist-temettu-testi](https://github.com/onuryuksel17/bist-temettu-testi) | Krizde temettü testi: 2014 ve 2018'de kurulan temettü portföyleri ana paranın ne kadarını geri getirdi? | — |
 
 #### 🤝 Katkı yapmak ister misiniz?
 
