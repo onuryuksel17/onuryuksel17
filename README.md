@@ -14,6 +14,8 @@ Borsa İstanbul ve Türkiye finans verisi üzerine açık kaynak araçlar geliş
 
 #### 🤝 Katkı yapmak ister misiniz?
 
+**Ana proje: [bistpanel](https://github.com/onuryuksel17/bistpanel).** Türkçe ya da İngilizce, küçük ve iyi tarif edilmiş işlerle başlayabilirsiniz; ilk PR'ınıza iki gün içinde dönüyoruz.
+
 Küçük ve iyi tarif edilmiş başlangıç işleri:
 [bistpanel](https://github.com/onuryuksel17/bistpanel/labels/good%20first%20issue) ·
 [tms29](https://github.com/onuryuksel17/tms29/labels/good%20first%20issue) ·
