@@ -14,6 +14,7 @@ Borsa İstanbul ve Türkiye finans verisi üzerine açık kaynak araçlar geliş
 
 #### Son katkılar
 
+- [borsapy #29](https://github.com/saidsurucu/borsapy/pull/29) — TEFAS’taki fon pay adedini `Fund.info` sözlüğüne `share_count` olarak ekledim. (açık)
 - [evdspy #39](https://github.com/SermetPekin/evdspy-repo/pull/39) — Testlerin yanlış koşulda atlanmasını düzelttim ve eski EVDS3 seri kodlarını güncelledim. (açık)
 - [evdspy #40](https://github.com/SermetPekin/evdspy-repo/pull/40) — Türkçe büyük İ içeren aramalarda sonuç bulunamaması sorununu düzelttim. (açık)
 - [pandas #73112](https://github.com/pandas-dev/pandas/pull/73112) — Düzensiz zaman serisinin ardından ikincil eksende düzenli seri çizimi için regresyon testi ekledim. (açık, taslak)
